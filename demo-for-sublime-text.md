@@ -42,4 +42,4 @@ git clone https://github.com/bitbegin/redlangserver.git -b sublime
 
 ## limits
 
-* don't support goto definition
+* don't support `goto definition`
