@@ -44,6 +44,13 @@
 
 **Notes**: `C:/ProgramData/Red/console-2019-xxx.exe` can be produced by `red-latest.exe --cli`
 
+## enable lsp
+
+Maybe you still need:
+
+* Run `LSP: Enable Language Server` from the Command Palette to enable your server.
+* restart sublime-text
+
 ## limits
 
 * don't support `goto definition`
