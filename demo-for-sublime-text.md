@@ -38,7 +38,7 @@
 
 ```
 
-**Notes**: `C:/ProgramData/Red/console-2019-xxx.exe` can be produced by `red-latest.exe --cli`
+**Notes**: `C:/ProgramData/Red/console-2019-xxx.exe` can be produced by `red-latest.exe --cli`. You also should use lastest(daily) Red version
 
 ## enable lsp
 
