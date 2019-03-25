@@ -18,7 +18,7 @@ git clone https://github.com/bitbegin/redlangserver.git -b sublime
 			"command":
 			[
 				"C:/ProgramData/Red/console-2019-2-24-82433.exe",
-				"D:/vscode-ext/VScode-extension/server/server.red",
+				"D:/path/to/server.red",
 				"debug-on"
 			],
 			"scopes": ["source.red"],
