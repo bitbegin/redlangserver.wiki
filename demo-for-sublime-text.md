@@ -42,6 +42,8 @@
 
 ```
 
+**Notes**: `C:/ProgramData/Red/console-2019-xxx.exe` can be produced by `red-latest.exe --cli`
+
 ## limits
 
 * don't support `goto definition`
