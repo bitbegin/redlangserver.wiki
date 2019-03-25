@@ -19,7 +19,7 @@ git clone https://github.com/bitbegin/redlangserver.git -b sublime
 			[
 				"C:/ProgramData/Red/console-2019-2-24-82433.exe",
 				"D:/path/to/server.red",
-				"debug-on"
+				"debug-off"
 			],
 			"scopes": ["source.red"],
 			"enabled": true,
