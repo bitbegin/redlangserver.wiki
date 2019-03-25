@@ -29,10 +29,6 @@
 			"enabled": true,
 			"languageId": "red"
 		},
-		"rls":
-		{
-			"enabled": false
-		}
 	},
 	"complete_all_chars": true,
 	"only_show_lsp_completions": true,
