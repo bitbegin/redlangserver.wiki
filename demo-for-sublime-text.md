@@ -32,10 +32,6 @@ git clone https://github.com/bitbegin/redlangserver.git -b sublime
 	},
 	"complete_all_chars": true,
 	"only_show_lsp_completions": true,
-	"log_debug": true,
-	"log_server": true,
-	"log_payloads": true,
-	"log_stderr": true,
 	"show_diagnostics_count_in_view_status": true,
 	"show_diagnostics_phantoms": true
 }
