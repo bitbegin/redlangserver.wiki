@@ -7,7 +7,9 @@
 
 git clone https://github.com/bitbegin/redlangserver.git -b sublime
 
-## configure `lsp` like this:
+## configure `lsp client` like this:
+
+>> `Preferences` -> `Package Settings` -> `LSP` -> `Settings`
 
 ```
 {
