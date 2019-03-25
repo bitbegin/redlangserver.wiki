@@ -50,4 +50,4 @@ Maybe you still need:
 ## limits
 
 * don't support `goto definition`, but you can use this way to goto definition
-
+![goto definition](https://raw.githubusercontent.com/bitbegin/redlangserver/sublime/goto-def.png)
