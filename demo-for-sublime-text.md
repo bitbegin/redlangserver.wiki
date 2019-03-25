@@ -21,7 +21,7 @@
 		{
 			"command":
 			[
-				"C:/ProgramData/Red/console-2019-2-24-82433.exe",
+				"C:/ProgramData/Red/console-2019-xxx.exe",
 				"D:/path/to/server.red",
 				"debug-off"
 			],
