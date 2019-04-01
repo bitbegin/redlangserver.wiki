@@ -5,7 +5,7 @@
 
 ## clone `lsp server`:
 
-* `git clone https://github.com/bitbegin/redlangserver.git -b sublime`
+* `git clone https://github.com/bitbegin/redlangserver.git`
 
 * we will use `server.red` (as `lsp server`) to configure `lsp client`
 
